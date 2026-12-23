@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Yiyuan Yuan | 计算机科学 · 南方科技大学</title>
-    <meta name="description" content="Yiyuan Yuan 的个人主页，介绍三维图形学、雷达感知与数据库系统方向的研究兴趣和开源项目。">
+    <meta name="description" content="南方科技大学 Yiyuan Yuan 的个人主页。研究兴趣包括神经网络、JEPA 与世界模型、强化学习、三维渲染和脑电、肌电等生物电信号识别。">
     <link rel="icon" type="image/svg+xml" href="yy.svg">
     <link rel="alternate" hreflang="en" href="index.html">
     <link rel="alternate" hreflang="zh-CN" href="zh.html">
@@ -20,6 +20,7 @@
         <nav>
           <a href="#about">关于我</a>
           <a href="#research">研究兴趣</a>
+          <a href="#experience">研究经历</a>
         </nav>
         <a class="language" href="index.html" lang="en"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12H22"/></svg>English</a>
       </div>
@@ -37,7 +38,7 @@
       <div class="flow">
         <section class="bio">
           <h2>关于我</h2>
-          <p class="intro">我在南方科技大学学习计算机科学。三维场景只加载了几秒，能看清哪些细节？只用雷达观察一个运动的物体，能判断它往哪里走吗？我关注的是如何从有限的数据中理解场景和运动。</p>
+          <p class="intro">我在南方科技大学学习计算机科学。我关注神经网络如何学习预测，从根据生物电信号判断人的下一步动作，到预测智能体的行动会如何改变环境。</p>
         </section>
         <section id="research">
           <h2>研究兴趣</h2>
@@ -45,25 +46,49 @@
             <article>
               <img width="110" height="80" alt="" src="topic-0.svg">
               <div>
-                <h3>三维图形学</h3>
-                <p>传输三维场景时，优先发送哪些内容，能让用户在加载过程中就开始自由浏览？</p>
+                <h3>神经网络</h3>
+                <p>神经网络如何在学习新类别的同时，保留对已有类别的识别能力？</p>
               </div>
             </article>
             <article>
               <img width="110" height="80" alt="" src="topic-1.svg">
               <div>
-                <h3>雷达感知</h3>
-                <p>当物体从雷达前方横穿而过时，仅凭雷达能否判断它的大小、类别和运动速度？</p>
+                <h3>JEPA 与世界模型</h3>
+                <p>联合嵌入预测架构（JEPA）能否通过预测场景的表征来预判变化，省去逐像素预测？</p>
               </div>
             </article>
             <article>
               <img width="110" height="80" alt="" src="topic-2.svg">
               <div>
-                <h3>数据库系统</h3>
-                <p>同一条查询在两个数据库里运行，速度差异有多少来自缓存和磁盘读写？</p>
+                <h3>强化学习</h3>
+                <p>当奖励很久以后才出现时，智能体如何判断之前哪些动作起了作用？</p>
+              </div>
+            </article>
+            <article>
+              <img width="110" height="80" alt="" src="topic-3.svg">
+              <div>
+                <h3>三维渲染</h3>
+                <p>相机移动时，应该优先加载三维场景中的哪些部分，才能让画面保持清晰？</p>
+              </div>
+            </article>
+            <article>
+              <img width="110" height="80" alt="" src="topic-4.svg">
+              <div>
+                <h3>生物电信号识别</h3>
+                <p>从脑电（EEG）、肌电（EMG）等生物电信号中，能识别出哪些运动意图？</p>
               </div>
             </article>
           </div>
+        </section>
+        <section id="experience">
+          <h2>研究经历</h2>
+          <article class="paper">
+            <p class="venue" lang="en">IEEE M2VIP 2025 · pp. 159–165</p>
+            <h3 lang="en"><a href="https://doi.org/10.1109/M2VIP67511.2025.11165727">Class-Incremental Learning for Myoelectric Locomotion Modes Prediction: Evaluating Replay Strategies Against Catastrophic Forgetting</a></h3>
+            <p class="authors" lang="en">Hanchun Lin, Xiaonan Xu, Binbin Luo, <strong>Yiyuan Yuan</strong>, Yuyang Zhang, Yuzhou Lin, Mingming Zhang</p>
+            <p>大一期间，我参与了基于肌电信号的运动模式预测研究。我们比较了不同的样本回放策略，考察模型学习新运动模式后，能否继续识别先前学过的模式。</p>
+            <p class="references"><a href="https://ieeexplore.ieee.org/document/11165727/">IEEE Xplore</a> · <a href="https://doi.org/10.1109/M2VIP67511.2025.11165727">DOI 10.1109/M2VIP67511.2025.11165727</a></p>
+          </article>
         </section>
       </div>
     </main>

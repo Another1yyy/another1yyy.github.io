@@ -75,6 +75,22 @@ html:lang(zh-CN) .topics p,html:lang(zh-CN) .projects p{font-size:1rem}
  header .wrap{font-size:.94rem}
  .section-heading h2{font-size:1.48rem}
 }
+#experience h2{margin-bottom:1.25rem}
+.paper{max-width:53rem}
+.paper h3{line-height:1.4;text-wrap:pretty;letter-spacing:-.01em}
+.paper .venue{font-weight:600;color:var(--blue);font-size:1.02rem;margin-bottom:.42rem}
+.paper .authors{font-size:1.02rem;margin:.55rem 0 .8rem}
+.paper strong{color:var(--ink);font-weight:700;white-space:nowrap}
+.paper .references{margin-top:.65rem;font-size:1rem;overflow-wrap:anywhere}
+.paper .references a{font-weight:570}
+.topics h3{line-height:1.28}
+@media(max-width:560px){
+ :root{scroll-padding-top:7rem}
+ header .wrap{display:grid;grid-template-columns:1fr auto;grid-template-rows:3.3rem 2.55rem;height:auto}
+ nav{grid-column:1/-1;grid-row:2;justify-content:space-between;gap:.3rem}
+ .language{grid-row:1;grid-column:2;border:none}
+ .language svg{display:block}
+}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media print{header,footer,summary,.all{display:none}.wrap{width:100%}article{break-inside:avoid}body{font-size:11pt}}
 
@@ -91,7 +107,7 @@ h1{font-size:clamp(2rem,3.1vw,2.55rem)}
 .meta{display:grid;gap:.6rem;border-top:1px solid var(--rule);padding-top:1.2rem}
 .flow section+section{margin-top:2.2rem}
 h2{font-size:1.75rem}
-.bio h2,#research h2,.section-heading{border-bottom:1px solid var(--rule);padding-bottom:.6rem;margin-bottom:1rem}
+.bio h2,#research h2,#experience h2,.section-heading{border-bottom:1px solid var(--rule);padding-bottom:.6rem;margin-bottom:1rem}
 .topics article{display:grid;grid-template-columns:5rem 1fr;gap:1.3rem;align-items:center;margin:1.4rem 0}
 .topics img{width:100%;height:auto}
 h3{font-size:1.2rem}
@@ -109,6 +125,7 @@ h3{font-size:1.2rem}
  .projects article{grid-template-columns:1fr auto}
 }
 @media(max-width:560px){
+ header .wrap{height:auto}
  .campus{float:none;width:100%;margin:0 auto 1rem;max-width:22rem}
  h1{font-size:2.5rem}
 }

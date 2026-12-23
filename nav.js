@@ -11,7 +11,17 @@ updateTab();
 window.addEventListener("scroll",updateTab,{passive:true});
 window.addEventListener("resize",updateTab);
 document.addEventListener("toggle",updateTab,true);
-document.querySelector(".language").addEventListener("click", e => {
-  const selected = document.querySelector('nav [aria-current]');
-  e.currentTarget.hash = selected && selected.hash !== "#about" ? selected.hash : "";
-});
+const languageLink = document.querySelector(".language");
+function syncLanguageLink() {
+  const current = tabs.find(tab => tab.hash === location.hash) ||
+    tabs.find(tab => tab.hasAttribute("aria-current"));
+  languageLink.hash = current && current.hash !== "#about" ? current.hash : "";
+}
+syncLanguageLink();
+window.addEventListener("hashchange", syncLanguageLink);
+window.addEventListener("scroll", () => {
+  if (!location.hash || location.hash === "#about") {
+    const selected = tabs.find(tab => tab.hasAttribute("aria-current"));
+    languageLink.hash = selected && selected.hash !== "#about" ? selected.hash : "";
+  }
+}, {passive:true});

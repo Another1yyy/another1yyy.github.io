@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Yiyuan Yuan | Computer Science · SUSTech</title>
-    <meta name="description" content="Yiyuan Yuan, computer science student at SUSTech in Shenzhen. Research interests in 3D graphics, radar perception and database systems.">
+    <meta name="description" content="Yiyuan Yuan at SUSTech. Research interests in neural networks, JEPA and world models, reinforcement learning, 3D rendering, and EEG and EMG signal recognition.">
     <link rel="icon" type="image/svg+xml" href="yy.svg">
     <link rel="alternate" hreflang="en" href="index.html">
     <link rel="alternate" hreflang="zh-CN" href="zh.html">
@@ -19,7 +19,8 @@
         <a class="logo" href="#about" aria-label="Yiyuan Yuan"><svg viewBox="0 0 72 50" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#155787" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13 Q18 -2 17 13 L15 23 Q14 34 34 8 C25 31 17 50 8 45 Q1 40 30 29 L44 24 M37 11 C56 -5 37 32 47 25 Q52 22 65 5 C55 27 45 51 36 44 Q29 37 68 26"/></svg></a>
         <nav>
           <a href="#about">About</a>
-          <a href="#research">Research</a>
+          <a href="#research">Interests</a>
+          <a href="#experience">Experience</a>
         </nav>
         <a class="language" href="zh.html" lang="zh-CN"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12H22"/></svg>中文</a>
       </div>
@@ -37,7 +38,7 @@
       <div class="flow">
         <section class="bio">
           <h2>About</h2>
-          <p class="intro">I study computer science at SUSTech. I’m interested in how much we can learn from partial data, from the first few seconds of a 3D stream to a radar view of a moving object.</p>
+          <p class="intro">I study computer science at SUSTech. I’m interested in how neural networks learn to predict what happens next, from a person’s next movement to the effects of an agent’s actions.</p>
         </section>
         <section id="research">
           <h2>Research interests</h2>
@@ -45,25 +46,49 @@
             <article>
               <img width="110" height="80" alt="" src="topic-0.svg">
               <div>
-                <h3>3D Graphics</h3>
-                <p>Which parts of a 3D scene should we transmit first so a viewer can explore it while the rest loads?</p>
+                <h3>Neural Networks</h3>
+                <p>How can a network learn new classes without forgetting the ones it already knows?</p>
               </div>
             </article>
             <article>
               <img width="110" height="80" alt="" src="topic-1.svg">
               <div>
-                <h3>Radar Perception</h3>
-                <p>How well can radar alone recover the size, class and motion of an object moving across its field of view?</p>
+                <h3>JEPA and World Models</h3>
+                <p>Can a joint-embedding predictive architecture (JEPA) learn to anticipate how a scene will change without predicting every pixel?</p>
               </div>
             </article>
             <article>
               <img width="110" height="80" alt="" src="topic-2.svg">
               <div>
-                <h3>Database Systems</h3>
-                <p>When two databases run the same query at different speeds, how much of the gap comes from caching and disk I/O?</p>
+                <h3>Reinforcement Learning</h3>
+                <p>How can an agent learn which actions led to a reward it received much later?</p>
+              </div>
+            </article>
+            <article>
+              <img width="110" height="80" alt="" src="topic-3.svg">
+              <div>
+                <h3>3D Rendering</h3>
+                <p>Which parts of a 3D scene should load first to keep the view clear as the camera moves?</p>
+              </div>
+            </article>
+            <article>
+              <img width="110" height="80" alt="" src="topic-4.svg">
+              <div>
+                <h3>Bioelectric Signal Recognition</h3>
+                <p>What can brain activity (EEG) and muscle activity (EMG) tell us about an intended movement?</p>
               </div>
             </article>
           </div>
+        </section>
+        <section id="experience">
+          <h2>Research experience</h2>
+          <article class="paper">
+            <p class="venue" lang="en">IEEE M2VIP 2025 · pp. 159–165</p>
+            <h3 lang="en"><a href="https://doi.org/10.1109/M2VIP67511.2025.11165727">Class-Incremental Learning for Myoelectric Locomotion Modes Prediction: Evaluating Replay Strategies Against Catastrophic Forgetting</a></h3>
+            <p class="authors" lang="en">Hanchun Lin, Xiaonan Xu, Binbin Luo, <strong>Yiyuan Yuan</strong>, Yuyang Zhang, Yuzhou Lin, Mingming Zhang</p>
+            <p>In my first year at SUSTech, I worked on predicting locomotion modes from muscle signals (EMG). We compared replay strategies to see how well a model retained earlier modes as it learned new ones.</p>
+            <p class="references"><a href="https://ieeexplore.ieee.org/document/11165727/">IEEE Xplore</a> · <a href="https://doi.org/10.1109/M2VIP67511.2025.11165727">DOI 10.1109/M2VIP67511.2025.11165727</a></p>
+          </article>
         </section>
       </div>
     </main>
