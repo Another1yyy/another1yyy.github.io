@@ -75,7 +75,6 @@ html:lang(zh-CN) .topics p,html:lang(zh-CN) .projects p{font-size:1rem}
  header .wrap{font-size:.94rem}
  .section-heading h2{font-size:1.48rem}
 }
-@media(max-width:355px){nav a:first-child{display:none}.section-heading{flex-wrap:wrap}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media print{header,footer,summary,.all{display:none}.wrap{width:100%}article{break-inside:avoid}body{font-size:11pt}}
 
